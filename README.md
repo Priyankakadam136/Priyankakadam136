@@ -9,15 +9,12 @@
 
 - 📫 How to reach me **priyankakadam9790@gmail.com**
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">🤝 Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/priyank95792977" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="priyank95792977" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/priyanka-kadam7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="priyanka-kadam7" height="30" width="40" /></a>
-<a href="https://instagram.com/___priyuuu__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="___priyuuu__" height="30" width="40" /></a>
-<a href="https://www.behance.net/priyankakadam10" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="priyankakadam10" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/priyanka-kadam7"><img src="https://skillicons.dev/icons?i=linkedin" width="35" alt="LinkedIn"/></a> <a href="https://github.com/Priyankakadam136"><img src="https://skillicons.dev/icons?i=github" width="35" alt="GitHub"/></a> <a href="https://www.behance.net/priyankakadam10"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/behance.svg" width="35" alt="Behance"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> </p>
+<h3 align="left">🛠️ Languages and Tools:</h3>
+<p align="left">    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="35" alt="HTML5"/></a>   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="35" alt="CSS3"/></a>   <a href="https://sass-lang.com/"><img src="https://skillicons.dev/icons?i=sass" width="35" alt="SCSS"/></a>   <a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap" width="35" alt="Bootstrap"/></a>   <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="35" alt="Tailwind CSS"/></a>   <a href="https://mui.com/"><img src="https://skillicons.dev/icons?i=materialui" width="35" alt="Material UI"/></a>   <a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" width="35" alt="Figma"/></a>   <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="35" alt="Git"/></a>   <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="35" alt="GitHub"/></a> <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="35" alt="React"/></a>      </p>
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=priyankakadam136&show_icons=true&locale=en&layout=compact" alt="priyankakadam136" /></p>
