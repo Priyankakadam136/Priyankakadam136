@@ -47,11 +47,11 @@
 
 <h3 align="left"> 📊 GitHub Overview </h3>
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyankakadam136&show_icons=true&hide_rank=true&hide_border=true&theme=default" alt="GitHub Statistics" />
+  <img src="https://github-stats-extended.vercel.app/api?username=priyankakadam136&show_icons=true&hide_rank=true&hide_border=true&theme=default" alt="GitHub Statistics" />
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyankakadam136&layout=compact&hide_border=true&theme=default&hide=Jupyter%20Notebook,C%23,ASP.NET" alt="Most Used Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=priyankakadam136&layout=compact&hide_border=true&theme=default&hide=Jupyter%20Notebook,C%23,ASP.NET" alt="Most Used Languages" />
 </p>
 
 <p align="center">
