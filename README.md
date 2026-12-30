@@ -20,6 +20,10 @@
 
 🚀 Focused on developing reusable frontend components and delivering seamless user experiences.
 
+☁️ Exploring Cloud Computing and DevOps practices.
+
+🐳 Hands-on experience with Docker, Jenkins, AWS and CI/CD.
+
 📝 I write articles on [https://priyankawritesdilse.wordpress.com/](https://priyankawritesdilse.wordpress.com/)
 
 📫 Reach me at priyankakadam9790@gmail.com.
@@ -33,8 +37,15 @@
 <h3 align="left"> 🛠️ Languages and Tools </h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,sass,bootstrap,tailwind,materialui,figma,git,github,docker,jenkins,aws,linux,bash,githubactions,terraform,ansible" />
+  <strong>Frontend & Development</strong><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,react,sass,bootstrap,tailwind,materialui,figma,git,github" />
 </p>
+
+<p align="left">
+  <strong>DevOps & Cloud</strong><br/>
+  <img src="https://skillicons.dev/icons?i=linux,bash,docker,jenkins,aws,githubactions,terraform,ansible" />
+</p>
+
 
 <h3 align="left"> 📊 GitHub Overview </h3>
 <p align="left">
