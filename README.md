@@ -33,16 +33,7 @@
 <h3 align="left"> 🛠️ Languages and Tools </h3>
 
 <p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="40" alt="HTML5"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="40" alt="CSS3"/></a>
-  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="40" alt="React"/></a>
-  <a href="https://sass-lang.com/"><img src="https://skillicons.dev/icons?i=sass" width="40" alt="SCSS"/></a>
-  <a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap" width="40" alt="Bootstrap"/></a>
-  <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="40" alt="Tailwind CSS"/></a>
-  <a href="https://mui.com/"><img src="https://skillicons.dev/icons?i=materialui" width="40" alt="Material UI"/></a>
-  <a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" width="40" alt="Figma"/></a>
-  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="40" alt="Git"/></a>
-  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"/></a>
+  <img src="https://skillicons.dev/icons?i=html,css,react,sass,bootstrap,tailwind,materialui,figma,git,github,docker,jenkins,aws,linux,bash,githubactions,terraform,ansible" />
 </p>
 
 <h3 align="left"> 📊 GitHub Overview </h3>
