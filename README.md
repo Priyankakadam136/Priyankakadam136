@@ -35,7 +35,6 @@
 <p align="left">
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="40" alt="HTML5"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="40" alt="CSS3"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=javascript" width="40" alt="JavaScript"/></a>
   <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="40" alt="React"/></a>
   <a href="https://sass-lang.com/"><img src="https://skillicons.dev/icons?i=sass" width="40" alt="SCSS"/></a>
   <a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap" width="40" alt="Bootstrap"/></a>
